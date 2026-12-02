@@ -25,7 +25,7 @@ app.get("/api/projects", (req, res) => {
         title: title.trim(),
         time: time.trim(),
         order: Number(order),
-        body: marked.parse(body.join("\n").trim())
+        body: marked.parse(body.join("\n").trim(), { breaks: true })
       };
     })
     .sort((a, b) => b.order - a.order); //order by descending
