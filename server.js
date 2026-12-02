@@ -1,10 +1,11 @@
 const express = require("express");
 const path = require("path");
+const { marked } = require("marked");
+const fs = require("fs");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-const fs = require("fs");
 
 // Middleware (express)
 app.use(express.json());                                   // parse JSON request bodies
@@ -24,7 +25,7 @@ app.get("/api/projects", (req, res) => {
         title: title.trim(),
         time: time.trim(),
         order: Number(order),
-        body: body.join("\n").trim()
+        body: marked.parse(body.join("\n").trim())
       };
     })
     .sort((a, b) => b.order - a.order); //order by descending

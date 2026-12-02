@@ -11,8 +11,8 @@ fetch("/api/projects")
       const time = document.createElement("h3");
       time.textContent = p.time;
 
-      const body = document.createElement("p");
-      body.textContent = p.body;
+      const body = document.createElement("div");
+      body.innerHTML = p.body;  
 
       li.append(title, time, body);
       list.appendChild(li);
