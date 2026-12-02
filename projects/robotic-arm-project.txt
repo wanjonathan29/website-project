@@ -1,0 +1,16 @@
+6DOF Robotic Arm Project 
+October 2026 - Current
+2610.22
+
+Currently, two of my friends and I are designing a Robotic Arm. We have currently started the CADing process and have planned out objectives of our project. The project involves tasks like:
+
+- Cross-referencing with public robotic arm designs
+- Using SolidWorks to CAD arm components and to model the arm itself
+- Making ROS2 infrastructure for the arm
+- Using Gazebo to simulate arm physics
+- Prototyping a mini version of the arm. 
+- Performing both inverse kinematics and forward kinematic calculations to solve motion on the Robotic arm
+- Testing autonomy through camera and ArUco Markers
+- Implementing firmware through BareMetal
+
+Currently, our group has already modeled our servo components and are currently CADing the robot arm. Our next step is to finish the CADing of the arm and implementing ROS2 to the model.
