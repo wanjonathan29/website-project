@@ -12,7 +12,6 @@ capacitors (input, output, soft start), resistors) for my schematic, I
 learned to properly read and decipher datasheets that matched the
 rating and footprint (0603, 1210) conventions that my design teams
 required.
-
 - Watching tutorials and explanation videos helped me understand
 the electrical background behind how buck converters work.
 
@@ -22,7 +21,6 @@ the electrical background behind how buck converters work.
 Learned the teams’ consistent naming conventions and developed
 knowledge on reading schematics through my efforts cross
 referencing with other buck schematics.
-
 - Learned to create custom component models based on datasheet
 information.
 
@@ -30,7 +28,6 @@ information.
 
 - Effectively placed components for short current paths, logical
 polygon pours and reasonable shape within Altium.
-
 - Developed experience validating PCB designs, by debugging
 issues that existed within my preliminary design (unrouted nets, net
 antennae, clearance violations).
