@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/wanjonathan29/website-project#readme",
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "marked": "^18.4.0"
   }
 }
