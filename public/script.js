@@ -1,11 +1,20 @@
-/* fetch("/api/projects")
+fetch("/api/projects")
   .then(res => res.json())
   .then(projects => {
     const list = document.getElementById("projects");
     projects.forEach(p => {
       const li = document.createElement("li");
-      li.textContent = `${p.title}: ${p.description}`;
+
+      const title = document.createElement("h2");
+      title.textContent = p.title;
+
+      const time = document.createElement("h3");
+      time.textContent = p.time;
+
+      const body = document.createElement("p");
+      body.textContent = p.body;
+
+      li.append(title, time, body);
       list.appendChild(li);
     });
   });
-*/

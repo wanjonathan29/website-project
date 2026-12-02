@@ -4,6 +4,8 @@ const path = require("path");
 const app = express();
 const PORT = process.env.PORT || 3000;
 
+const fs = require("fs");
+
 // Middleware (express)
 app.use(express.json());                                   // parse JSON request bodies
 app.use(express.static(path.join(__dirname, "public")));   // serve HTML/CSS/JS
@@ -13,13 +15,23 @@ const messages = [];
  
 // GET: read data
 app.get("/api/projects", (req, res) => {
-  res.json([
-    { title: "Jonathan Wan Personal Website", description: "Built with Node and Express" },
-    { title: "Project Two", description: "Something I made"}
-  ]);
+  const dir = path.join(__dirname, "projects");
+  const projects = fs.readdirSync(dir)
+    .filter(f => f.endsWith(".txt"))
+    .map(f => {
+      const [title, time, order, ...body] = fs.readFileSync(path.join(dir, f), "utf8").split("\n");
+      return {
+        title: title.trim(),
+        time: time.trim(),
+        order: Number(order),
+        body: body.join("\n").trim()
+      };
+    })
+    .sort((a, b) => b.order - a.order); //order by descending
+  res.json(projects);
 });
 
-// POST: receive data
+// receive data: unnecessary
 app.post("/api/messages", (req, res) => {
   const { name, text } = req.body;
 
