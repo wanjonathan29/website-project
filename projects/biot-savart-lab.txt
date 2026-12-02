@@ -1,0 +1,13 @@
+Biot-Savart Lab 
+February 2026
+2602
+
+In the second semester of Grade 12, I asked my physics teacher for some supplies to carry out a lab I had designed myself to investigate a part of an electromagnetism I was interested in, Biot Savart’s Law. Outside of class time I would come in and perform my trials. Throughout this process, I:
+
+- Investigated the mathematical and physics background of Ampere’s Law and eventually the background of Biot-Savart Law, applying it to predicting magnetic flux in a solenoid. 
+- Designed a theoretical procedure, choosing an effective apparatus and data points to ensure a relationship could be found.
+- Used my hands-on skills from Robotics to create my own test solenoids of different loop per unit length values by bending 16 AWG wire into solenoids
+- Learned circuit design to create a circuit that could handle 6A/6V safely (high power dissipation, wire diameter) and show prominent results given restraints in precision.
+- Handled components (power supply, probe, multimeter) with precaution (insulated gloves, kill switch). 
+- Developed data processing skills with Excel, concluding a linear trend with a percent error of 4% in slope. 
+- Evaluated random and systematic errors, proposing and evaluating potential procedure improvements (e.g. using a voltage regulator (buck converter)). 
