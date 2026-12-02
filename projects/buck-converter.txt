@@ -1,6 +1,6 @@
 Buck Converter Project
 October 2026
-5
+2610
 To prepare for roles on University of Waterloo’s hardware design teams, I
 created a PCB design for a 12V to 3.3V/2A buck converter. Through this
 process, I split work into three stages:
