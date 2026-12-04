@@ -12,13 +12,14 @@ nav {
   display: flex;
   justify-content: center;
   gap: 2rem;
-  padding: 1rem;
+  padding: 1.5rem;
   background: #222;
 }
 
 nav a {
   color: white;
   text-decoration: none;
+  font-size: 1.4rem;
 }
 
 nav a:hover {
@@ -37,22 +38,34 @@ main {
   padding: 3rem 1rem;
 } 
 
-main.wide {
-  max-width: 900px;
+main h1, main h2{
+  margin-top: 0;
+}
+
+main.wide { 
+  padding-top: 1.5rem;
+  margin-left: 0;
+  padding-left: 1rem;
+  max-width: none;
+}
+
+h3{
+  margin-top: 0rem;
 }
 
 .layout {
   display: flex;
-  gap: 3rem;
+  gap: 5rem;
   align-items: flex-start;
 }
 
 aside {
   position: sticky;
   top: 5rem;
-  width: 180px;
+  width: 200px;
   flex-shrink: 0;
 }
+
 aside h3{
   margin: 0 0 0.5rem;
 }
@@ -95,7 +108,9 @@ html {
 }
 
 #projects {
+  margin-top: 0rem;
   list-style: none;
+  max-width: 500px;
   padding: 0;
 }
 
@@ -109,5 +124,6 @@ html {
 
 #projects ul {
   list-style: disc;
-  padding-left: 1rem;
+  padding-left: 2rem;
+  margin-top: 0rem;
 }
