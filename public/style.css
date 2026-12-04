@@ -53,6 +53,9 @@ aside {
   width: 180px;
   flex-shrink: 0;
 }
+aside h3{
+  margin: 0 0 0.5rem;
+}
 
 #toc {
   list-style: none;
